@@ -7,13 +7,11 @@ const birds = [
     title: "Projects",
     path: "/projects",
     image: "/images/lefty bird.png",
-  },
-  {
+  },{
     title: "Contact",
     path: "/contact",
     image: "/images/Center bird.png",
-  },
-  {
+  },{
     title: "About",
     path: "/about",
     image: "/images/Right bird.png",
@@ -64,7 +62,7 @@ export default function BirdMenu() {
     }, 700);}
 
   return (
-      <div className="relative hidden h-[200px] md:block">
+      <div className="relative z-10 hidden h-[120px] md:block">
       <div className="absolute top-[120px] w-full border-b-2 border-black"></div>
       <div className="absolute top-[70px] right-0 flex items-start justify-end gap-16 px-24">
 
@@ -102,9 +100,7 @@ export default function BirdMenu() {
                           : "-translate-y-[100vh]"
                         : "transition-transform duration-300 group-hover:-translate-y-3"
                     }`}/>
-
               </div>
-
               <h3 className="mt-[30px] text-lg font-bold">
                 {bird.title}
               </h3>
