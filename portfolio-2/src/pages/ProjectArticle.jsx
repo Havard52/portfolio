@@ -29,7 +29,7 @@ export default function ProjectArticle() {
           <figcaption className="mt-2 text-sm italic">{project.caption}</figcaption>
         </figure>
         <div className="my-6 flex flex-wrap gap-6 font-bold">
-          <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="underline hover:opacity-60">Live website</a>
+          {project.liveUrl && (<a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="underline hover:opacity-60">Live website</a>)}
           <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="underline hover:opacity-60">GitHub repository</a>
           <a href={project.readmeUrl} target="_blank" rel="noopener noreferrer" className="underline hover:opacity-60">README</a>
         </div>

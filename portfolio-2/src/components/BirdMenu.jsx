@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import { motion } from "motion/react";
 
 
 const birds = [
@@ -82,8 +83,6 @@ export default function BirdMenu() {
                 isActive ? "invisible" : ""
               }`}>
               <div className="relative h-[115px] w-[35px]">
-
-
                 <img
                   src={
                     isFlying || isReturning
@@ -101,10 +100,16 @@ export default function BirdMenu() {
                         : "transition-transform duration-300 group-hover:-translate-y-3"
                     }`}/>
               </div>
-              <h3 className="mt-[30px] text-lg font-bold">
-                {bird.title}
-              </h3>
-
+           <motion.h3
+                  initial={false}
+                  animate={{ opacity: isReturning || isFlying || isActive ? 0 : 1 }}
+                  transition={{
+                    duration: isReturning || isFlying || isActive ? 0 : 0.8,
+                    ease: "easeInOut",
+                  }}
+                  className="mt-[30px] text-lg font-bold">
+                  {bird.title}
+                </motion.h3>
             </Link>
           );
         })}
