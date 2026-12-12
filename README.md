@@ -6,13 +6,13 @@ This website is an upgraded version of my original portfolio from my first year 
 
 The website showcases some projects I developed throughout my studies at Noroff.
 
-# The design
+### The design
 I wanted to preserve the original minimalist, retro gaming-inspired design, using colours associated with the 1980s and early 1990s. Being born in 1989, I wanted the visual identity to reflect a sense of nostalgia and remind me of my first encounters with computers.
 
 The buttons are designed to look like the keys of an old computer keyboard. When hovered over, they move downwards. This adds a playful element to an otherwise simple design.
 
 
-# The birds menu
+### The birds menu
 The original idea behind the bird navigation was introduced in my first portfolio. When the user hovers over a bird, it moves upwards as if the bird is stressed. This as an indicaton that the element is interactive.
 
 When clicked, the bird flies away from the cable, taking the user to the corresponding page. When another bird is clicked, the previous bird returns to the cable. This means that the user can never make all the birds fly away at the same time.
@@ -92,7 +92,7 @@ The following improvements were made for Portfolio 2:
 
 ## Live Website
 
-Coming soon.
+[Portfolio](https://portfolio-havard.netlify.app/#/)
 
 ## Contact
 
