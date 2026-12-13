@@ -46,7 +46,7 @@ const projects = [
 },{
   id: "science-museum",
   title: "Community Science Museum",
-  featured: true,
+  featured: false,
   image: "/images/Skjermbilde 2023-12-02 184955.png",
   teaser: "A website for a fictional science museum, designed to appeal to both children and adults.",
   description: "My first semester project. A website for the fictional Community Science Museum. The site is intended to appeal to both children and adults.",
@@ -65,6 +65,18 @@ const projects = [
   liveUrl: "https://timely-malasada-dee926.netlify.app/",
   githubUrl: "https://github.com/Noroff-FEU-Assignments/project-exam-1-Havard52",
   readmeUrl: "https://github.com/Noroff-FEU-Assignments/project-exam-1-Havard52#readme",
-},];
+},
+{
+  id: "css-frameworks",
+  title: "ShaRecipes",
+  featured: true,
+  image: "/images/sharecipes.png",
+  teaser: "A fictional social media platform for sharing recipes, built using Bootstrap and Sass.",
+  description: "ShaRecipes was developed as part of the CSS Frameworks course at Noroff. The project explores responsive layouts, reusable Bootstrap components and customised styling using Sass. For Portfolio 2, I improved the accessibility, validation and responsive layout of the sign-in form.",
+  caption: "Screenshot of the ShaRecipes website.",
+  liveUrl: "https://portfolio-havard.netlify.app/#/projects",
+  githubUrl: "https://github.com/Havard52/css-frameworks-ca",
+  readmeUrl: "https://github.com/Havard52/css-frameworks-ca#readme",
+}];
 
 export default projects;
