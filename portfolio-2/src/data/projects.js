@@ -70,7 +70,7 @@ const projects = [
   id: "css-frameworks",
   title: "ShaRecipes",
   featured: true,
-  image: "/images/shareceipes.png",
+  image: "/images/sharecepies.png",
   teaser: "A fictional social media platform for sharing recipes, built using Bootstrap and Sass.",
   description: "ShaRecipes was developed as part of the CSS Frameworks course at Noroff. The project explores responsive layouts, reusable Bootstrap components and customised styling using Sass. For Portfolio 2, I improved the accessibility, validation and responsive layout of the sign-in form.",
   caption: "Screenshot of the ShaRecipes website.",
