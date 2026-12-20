@@ -29,7 +29,7 @@ const projects = [
   teaser: "An auction platform where users can create listings, place bids and manage their own auctions using the Noroff API.",
   description: "My second semester project at Noroff. An auction platform built with Bootstrap, Sass and JavaScript. Users can register, log in, create auction listings, place bids and manage their own listings. The project also includes filtering and pagination.",
   caption: "Screenshot of Auction Network Society.",
-  liveUrl: "",
+  liveUrl: "https://semesterproject2havav.netlify.app/",
   githubUrl: "https://github.com/Havard52/Semester-Project-2",
   readmeUrl: "https://github.com/Havard52/Semester-Project-2#readme",
 },{
