@@ -1,6 +1,9 @@
 # Portfolio 2
 My portfolio website (created as part of my studies at Noroff)
 
+## Video Presentation
+[Watch my Portfolio 2 presentation](https://www.youtube.com/watch?v=7mVvU_oU5fo)
+
 ## Description
 This website is an upgraded version of my original portfolio from my first year at Noroff. The goal was to rebuild the website using a javaScript framework and a CSS framework while maintaining the original design.
 
